@@ -1,0 +1,22 @@
+{
+    "type": "range_choice",
+    "input": "huala_huala:x_mod_",
+    "max_exclusive": 2.9,
+    "min_inclusive": 2.0,
+    "when_out_of_range": -1.0,
+    "when_in_range": {
+        "type": "range_choice",
+        "input": "huala_huala:z_mod_",
+        "max_exclusive": 2.9,
+        "min_inclusive": 2.0,
+        "when_out_of_range": -1.0,
+        "when_in_range": {
+            "type": "range_choice",
+            "input": "huala_huala:y_mod_",
+            "max_exclusive": 2.9,
+            "min_inclusive": 2.0,
+            "when_out_of_range": -1.0,
+            "when_in_range": 0.5
+        }
+    }
+}

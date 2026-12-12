@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "minecraft:ore_vein",
+      "ore_block": "minecraft:air",
+      "raw_ore_block": "minecraft:air",
+      "filler_block": "minecraft:air",
+      "raw_ore_chance": 1.0,
+      "filler_gap": 1.0,
+      "richness": 1.0,
+      "density": {
+        "type": "range_choice",
+        "input": "huala_huala:xyz_mod_1_5",
+        "max_exclusive": 1.0,
+        "min_inclusive": 0.0,
+        "when_in_range": 0.0,
+        "when_out_of_range": 1.0
+      }
+    },
+    {
+      "type": "minecraft:ore_vein",
+      "ore_block": {
+        "id": "minecraft:light",
+        "properties": {
+          "level": "0",
+          "waterlogged": "false"
+        }
+      },
+      "raw_ore_block": {
+        "id": "minecraft:light",
+        "properties": {
+          "level": "0",
+          "waterlogged": "false"
+        }
+      },
+      "filler_block": {
+        "id": "minecraft:light",
+        "properties": {
+          "level": "0",
+          "waterlogged": "false"
+        }
+      },
+      "raw_ore_chance": 1.0,
+      "filler_gap": 1.0,
+      "richness": 1.0,
+      "density": {
+        "type": "range_choice",
+        "input": "huala_huala:xyz_mod_2_3",
+        "max_exclusive": 1.0,
+        "min_inclusive": 0.0,
+        "when_in_range": 0.0,
+        "when_out_of_range": 1.0
+      }
+    },
+    "huala_huala:random_blocks_list",
+    {
+      "type": "minecraft:block",
+      "result_state": {
+        "id": "minecraft:stone"
+      }
+    }
+  ]
+}

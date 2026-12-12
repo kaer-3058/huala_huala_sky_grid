@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": [
+      "随机方块-网格空岛 \n",
+      "By ka__er"
+    ],
+    "min_format": [121,0],
+    "max_format": 2147
+  }
+}
