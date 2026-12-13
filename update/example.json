@@ -1,0 +1,37 @@
+{
+    "type": "minecraft:sequence",
+    "sequence": [
+        {
+            "type": "minecraft:condition",
+            "if_true": {
+                "type": "minecraft:noise_threshold",
+                "noise": "huala_huala:scattered_random",
+                "is_3d": true,
+                "min_threshold": -0.921,
+                "max_threshold": -0.8709914946
+            },
+            "then_run": {
+                "type": "minecraft:block",
+                "result_state": {
+                    "id": "minecraft:acacia_button"
+                }
+            }
+        },
+        {
+            "type": "minecraft:condition",
+            "if_true": {
+                "type": "minecraft:noise_threshold",
+                "noise": "huala_huala:scattered_random",
+                "is_3d": true,
+                "min_threshold": -0.8709914946,
+                "max_threshold": -0.837488614
+            },
+            "then_run": {
+                "type": "minecraft:block",
+                "result_state": {
+                    "id": "minecraft:acacia_door"
+                }
+            }
+        }
+    ]
+}
