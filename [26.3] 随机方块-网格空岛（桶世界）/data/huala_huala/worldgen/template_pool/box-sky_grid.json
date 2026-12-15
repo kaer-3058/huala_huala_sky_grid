@@ -1,0 +1,14 @@
+{
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 1,
+            "element": {
+                "projection": "rigid",
+                "element_type": "minecraft:single_pool_element",
+                "location": "huala_huala:box-sky_grid",
+                "processors": "minecraft:empty"
+            }
+        }
+    ]
+}

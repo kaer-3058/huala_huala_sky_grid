@@ -1,0 +1,8 @@
+{
+    "feature": "huala_huala:box-sky_grid",
+    "placement": [
+        {
+            "type": "minecraft:biome"
+        }
+    ]
+}

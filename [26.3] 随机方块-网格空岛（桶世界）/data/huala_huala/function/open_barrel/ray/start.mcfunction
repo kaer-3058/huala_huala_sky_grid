@@ -1,0 +1,55 @@
+##视追
+
+scoreboard players set #temp1 int 0
+
+execute positioned ^ ^ ^0.0 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.1 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.2 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.3 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.4 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.5 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.6 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.7 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.8 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^0.9 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.0 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.1 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.2 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.3 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.4 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.5 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.6 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.7 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.8 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^1.9 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.0 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.1 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.2 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.3 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.4 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.5 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.6 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.7 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.8 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^2.9 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.0 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.1 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.2 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.3 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.4 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.5 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.6 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.7 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.8 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^3.9 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.0 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.1 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.2 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.3 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.4 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.5 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.6 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.7 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.8 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^4.9 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop
+execute positioned ^ ^ ^5.0 if score #temp1 int matches 0 run function huala_huala:open_barrel/ray/loop

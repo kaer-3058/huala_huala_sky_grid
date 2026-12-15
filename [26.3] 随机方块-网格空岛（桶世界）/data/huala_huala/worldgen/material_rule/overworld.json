@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "minecraft:block",
+      "result_state": {
+        "id": "minecraft:stone"
+      }
+    }
+  ]
+}

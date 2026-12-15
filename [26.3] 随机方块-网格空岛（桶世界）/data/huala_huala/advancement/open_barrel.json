@@ -1,0 +1,13 @@
+{
+    "criteria": {
+        "a": {
+            "trigger": "minecraft:player_generates_container_loot",
+            "conditions": {
+                "loot_tables": "huala_huala:random_item_loot_table"
+            }
+        }
+    },
+    "rewards": {
+        "function": "huala_huala:open_barrel/start"
+    }
+}

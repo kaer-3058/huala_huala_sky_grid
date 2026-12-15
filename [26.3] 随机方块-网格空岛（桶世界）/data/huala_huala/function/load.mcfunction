@@ -1,0 +1,4 @@
+scoreboard objectives add int dummy
+
+gamerule max_command_forks 1000000000
+gamerule max_command_sequence_length 1000000000

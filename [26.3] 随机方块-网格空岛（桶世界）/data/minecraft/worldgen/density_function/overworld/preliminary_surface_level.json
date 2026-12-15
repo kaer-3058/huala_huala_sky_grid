@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:find_top_surface",
+  "density": "huala_huala:overworld/final_density",
+  "upper_bound": 80.0,
+  "lower_bound": 60,
+  "cell_height": 4
+}

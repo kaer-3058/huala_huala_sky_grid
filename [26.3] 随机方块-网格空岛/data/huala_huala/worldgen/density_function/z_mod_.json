@@ -1,0 +1,9 @@
+{
+    "type": "gradient",
+    "axis": "z",
+    "tiling": "repeat",
+    "from_coordinate": 0,
+    "from_value": 0.0,
+    "to_coordinate": 4,
+    "to_value": 4.0
+}

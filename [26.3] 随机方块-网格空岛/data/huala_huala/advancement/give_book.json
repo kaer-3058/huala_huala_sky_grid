@@ -1,0 +1,10 @@
+{
+    "criteria": {
+        "a": {
+            "trigger": "tick"
+        }
+    },
+    "rewards": {
+        "function": "huala_huala:give_book"
+    }
+}
