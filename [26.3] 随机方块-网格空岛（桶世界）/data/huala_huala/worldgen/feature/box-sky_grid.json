@@ -3,7 +3,7 @@
     "templates": [
         {
             "data": {
-                "id": "huala_huala:box-sky_grid",
+                "id": "huala_huala:box-sky_grid_padded",
                 "rotations": ["none"]
             },
             "weight": 1
